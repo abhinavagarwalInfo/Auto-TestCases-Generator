@@ -1,0 +1,8 @@
+{
+  "theme": "dark",
+  "encoding": "utf-8",
+  "protocol": "HTTPS",
+  "timelineEnabled": true,
+  "thumbnailForBase64": true,
+  "css": ".card { border-radius: 18px !important; }.expand-btn {cursor:pointer; transition:0.3s;}.expand-btn:hover {transform:scale(1.05);}.status-pass {animation: greenPulse 2s infinite;}@keyframes greenPulse {0% {box-shadow: 0 0 0 0 rgba(0,255,0,0.4);}70% {box-shadow: 0 0 20px 20px rgba(0,255,0,0);}100% {box-shadow: 0 0 0 0 rgba(0,255,0,0);}}"
+}

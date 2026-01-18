@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="utf-8"/><title>Auto TC Generator</title></head>
+<body>
+  <h1>Auto</h1>
+  <form action="/generate-tests" method="post">
+    <input type="text" name="url" placeholder="Enter URL" size="60"/>
+    <button type="submit">Generate Tests</button>
+  </form>
+  <form action="/run-tests" method="post" style="margin-top:10px;">
+    <button type="submit">Run Generated Tests</button>
+  </form>
+  <div style="margin-top:20px;">
+    <p th:text="${message}"></p>
+    <ul th:if="${results != null}" th:each="r : ${results}">
+      <li th:text="${r.testName + ' - ' + r.status + ' - ' + r.details}"></li>
+    </ul>
+  </div>
+</body>
+</html>
